@@ -1,0 +1,16 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     double[] numbers =  {1.5, 2.3,5.7,8.7,9.5,2.7,6.7,9.9,};
+     numbers[5] = sc.nextDouble();
+     for(int i=0; i < 8; i++){
+      System.out.println(numbers[i]);
+     }
+     System.out.println();
+     for(int i=7; i >= 0; i--){
+      System.out.println(numbers[i]);
+     }
+    }
+}
